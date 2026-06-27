@@ -1,0 +1,38 @@
+XboxScoutPro/
+│
+├── app/
+│   ├── api/
+│   │   └── __init__.py
+│   │
+│   ├── bot/
+│   │   └── __init__.py
+│   │
+│   ├── collectors/
+│   │   └── __init__.py
+│   │
+│   ├── core/
+│   │   └── __init__.py
+│   │
+│   ├── database/
+│   │   └── __init__.py
+│   │
+│   ├── models/
+│   │   └── __init__.py
+│   │
+│   ├── scheduler/
+│   │   └── __init__.py
+│   │
+│   └── services/
+│       └── __init__.py
+│
+├── docs/
+│
+├── tests/
+│
+├── logs/
+│
+├── .env.example
+├── .gitignore
+├── pyproject.toml
+├── README.md
+└── run.py
